@@ -1,0 +1,8 @@
+4096 labeled states; 4094 transient; 30 edges; uniform singleton mean
+coefficient equations 945714 all exact; zero terminal column
+coefficient table SHA-256 (degree-major, state mask ascending, 128-byte unsigned big endian) c071a36d839f48b11542ed4eb6fc84345409d48e10acf27f28192448670649a1
+positive coefficients D, Q after removing r^11, P: 230 219 226
+gap/r^11 near 0: 430841250602244632099910083521/3025999809915267361464288000000 0.1423798009472806
+gap/(r-1)^2 near 1: 90656056136/22297432954689 0.004065762023826857
+gap*r^2 at infinity: 1/81
+PASS for this 12-vertex graph, all real r>0 except equality at r=1

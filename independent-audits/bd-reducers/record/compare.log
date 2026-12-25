@@ -1,0 +1,8 @@
+mask comparison: all 4096 classifications, 33660 grouped jump entries, 4094 normalized rows match
+automorphisms 128 Burnside sum 29568 orbit size histogram {1: 4, 2: 6, 4: 30, 8: 55, 16: 74, 32: 51, 64: 11}
+complement identity all 942080 entries; distinct state polynomials 231
+exact coefficient comparison and CSV: 686 of 686 equal
+all 230 projective pairs checked at both coordinates
+additional direct determinant checks 116 OK
+additional direct determinant checks 117 OK
+additional direct determinant checks 239 OK

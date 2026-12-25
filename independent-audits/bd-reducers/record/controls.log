@@ -1,0 +1,4 @@
+rejected degree-110 coefficient +1 (2047, 111, 'invalid coefficient')
+rejected connected degree-preserving edge swap (1519, 7, 'invalid coefficient')
+singleton at r=1: private 1/8 hub 1/16 uniform mean 1/12 equal orbit error 3/32
+P[113]+1 detected at degrees 124,125,126 even though every coefficient stayed positive
