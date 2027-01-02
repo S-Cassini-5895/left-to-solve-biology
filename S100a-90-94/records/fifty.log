@@ -1,0 +1,11 @@
+N W H  H_layouts  caps  disjoint
+64 5 13  0  0  0
+64 6 11  56  56  0
+64 6 12  0  0  0
+64 7 10  30844  32844  2184
+64 7 11  0  0  0
+64 8 8  144  144  24
+64 8 9  260060  321980  29260
+64 8 10  0  0  0
+64 9 9  0  0  0
+PASS no 51+ retained assignment through dimension sum 18, nodes 272016

@@ -1,0 +1,18 @@
+reverse_y 2258 35060
+reverse_x 2258 35060
+half_turn 0 0
+diagonal 0 0
+other_diagonal 0 0
+clockwise 0 0
+counterclockwise 0 0
+PASS fixed-set equality phase 0 tied orbits 1129
+blank_rows_1 2847060 4094528
+blank_columns_1 2847060 4094528
+blank_row_index 1 1382716 1913718
+blank_row_index 2 40592 133324
+blank_row_index 3 222 222
+blank_row_index 4 0 0
+blank_row_index 5 222 222
+blank_row_index 6 40592 133324
+blank_row_index 7 1382716 1913718
+PASS blank expansion phase 0 orbits 711765 also_tied 0

@@ -1,0 +1,47 @@
+PASS 31 retained assignments on 8 layouts. All blocked at H97.
+eight.log enclosed H-complement sites and multiplicities [(2, 24), (3, 3)]
+nine0.log enclosed H-complement sites and multiplicities [(3, 2)]
+nine1.log enclosed H-complement sites and multiplicities [(3, 2)]
+PASS 31 assignments with p(H)=22, p(K)=18 and no enclosed K-complement sites.
+PASS all 48 residual (phase,H,Q) records identical and every record has overlapping forced flanks.
+PASS geometry comparisons 9 placements 355024 no forced clash 31468
+CLOSED 8 10 phase 0 layouts 6 assignments 27 extensions 0
+CLOSED 9 9 phase 0 layouts 1 assignments 2 extensions 0
+CLOSED 9 9 phase 1 layouts 1 assignments 2 extensions 0
+width 7 phase 1 H-only patterns [((16, 17, 10), 16)]
+width 8 phase 0 H-only patterns [((10, 21, 16), 5), ((16, 17, 10), 22)]
+width 9 phase 0 H-only patterns [((16, 17, 10), 2)]
+width 9 phase 1 H-only patterns [((10, 21, 16), 2)]
+PASS 8 10 phase 0 positive walks and images 32 layouts 32 exact retained paths matched 32
+PASS 9 9 phase 0 positive walks and images 128 layouts 128 exact retained paths matched 128
+PASS 9 9 phase 1 positive walks and images 128 layouts 128 exact retained paths matched 128
+PASS reference 7 11 phase 1 layouts 8 assignments 64
+PASS reference 8 10 phase 0 layouts 12 assignments 54
+PASS production 8 10 phase 0 layouts 12 assignments 54
+PASS reference 9 9 phase 0 layouts 8 assignments 16
+PASS production 9 9 phase 0 layouts 8 assignments 16
+PASS reference 9 9 phase 1 layouts 8 assignments 16
+PASS production 9 9 phase 1 layouts 8 assignments 16
+PASS half payloads 1206 unordered pairs 726615 eligible representatives 1088
+PASS 65536 edge transitions, 33554432 counter transitions
+PASS 23664 masks against padded coordinates
+PASS role tests by omissions (<0,0,1,2+) 2 1281 614 793 subsets 220346 successful sides 2300
+5 13 0 4
+6 11 0 6
+6 11 1 6
+6 12 0 32
+6 12 1 32
+7 10 0 32
+7 10 1 32
+7 11 0 64
+7 11 1 64
+8 8 0 4
+8 8 1 4
+8 9 0 32
+8 9 1 32
+8 10 0 32
+8 10 1 32
+9 9 0 128
+9 9 1 128
+PASS exact placements 664 nodes 10452
+PASS recorded outputs and assignment controls

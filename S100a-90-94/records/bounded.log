@@ -1,0 +1,3 @@
+CPU 2, AS limit 2147483648, time limit 600 seconds per run
+PASS component/from_k
+PASS compact

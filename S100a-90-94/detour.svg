@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="626" viewBox="0 0 1060 626" role="img" aria-label="The six steps between H10 and H16 must cross above the neighbors of H97. The only feasible first step already holds another H.">
+<rect x="0" y="0" width="1060" height="626" fill="#f3f6f8" stroke="none" rx="0"/>
+<text x="530" y="44" font-size="31" font-family="DejaVu Sans" font-weight="700" fill="#17384b" text-anchor="middle">Six steps past H97</text>
+<text x="530" y="77" font-size="19" font-family="DejaVu Sans" font-weight="400" fill="#17384b" text-anchor="middle">The shortest possible crossing needs three horizontal and three vertical steps.</text>
+<rect x="30" y="103" width="486" height="425" fill="white" stroke="#c9d6df" rx="14"/>
+<text x="273" y="137" font-size="22" font-family="DejaVu Sans" font-weight="700" fill="#17384b" text-anchor="middle">H16 to H10</text>
+<line x1="109" y1="458" x2="109" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="175" y1="458" x2="175" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="241" y1="458" x2="241" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="307" y1="458" x2="307" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="373" y1="458" x2="373" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="439" y1="458" x2="439" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="109" y1="458" x2="439" y2="458" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="109" y1="392" x2="439" y2="392" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="109" y1="326" x2="439" y2="326" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="109" y1="260" x2="439" y2="260" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="109" y1="194" x2="439" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="109" cy="458" r="3" fill="#97acb9"/>
+<circle cx="109" cy="392" r="3" fill="#97acb9"/>
+<circle cx="109" cy="326" r="3" fill="#97acb9"/>
+<circle cx="109" cy="260" r="3" fill="#97acb9"/>
+<circle cx="109" cy="194" r="3" fill="#97acb9"/>
+<circle cx="175" cy="458" r="3" fill="#97acb9"/>
+<circle cx="175" cy="392" r="3" fill="#97acb9"/>
+<circle cx="175" cy="326" r="3" fill="#97acb9"/>
+<circle cx="175" cy="260" r="3" fill="#97acb9"/>
+<circle cx="175" cy="194" r="3" fill="#97acb9"/>
+<circle cx="241" cy="458" r="3" fill="#97acb9"/>
+<circle cx="241" cy="392" r="3" fill="#97acb9"/>
+<circle cx="241" cy="326" r="3" fill="#97acb9"/>
+<circle cx="241" cy="260" r="3" fill="#97acb9"/>
+<circle cx="241" cy="194" r="3" fill="#97acb9"/>
+<circle cx="307" cy="458" r="3" fill="#97acb9"/>
+<circle cx="307" cy="392" r="3" fill="#97acb9"/>
+<circle cx="307" cy="326" r="3" fill="#97acb9"/>
+<circle cx="307" cy="260" r="3" fill="#97acb9"/>
+<circle cx="307" cy="194" r="3" fill="#97acb9"/>
+<circle cx="373" cy="458" r="3" fill="#97acb9"/>
+<circle cx="373" cy="392" r="3" fill="#97acb9"/>
+<circle cx="373" cy="326" r="3" fill="#97acb9"/>
+<circle cx="373" cy="260" r="3" fill="#97acb9"/>
+<circle cx="373" cy="194" r="3" fill="#97acb9"/>
+<circle cx="439" cy="458" r="3" fill="#97acb9"/>
+<circle cx="439" cy="392" r="3" fill="#97acb9"/>
+<circle cx="439" cy="326" r="3" fill="#97acb9"/>
+<circle cx="439" cy="260" r="3" fill="#97acb9"/>
+<circle cx="439" cy="194" r="3" fill="#97acb9"/>
+<line x1="307" y1="392" x2="307" y2="326" stroke="#8197a3" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="307" y1="326" x2="307" y2="260" stroke="#8197a3" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="307" y1="260" x2="307" y2="194" stroke="#8197a3" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="373" y1="326" x2="373" y2="194" stroke="#417c85" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>
+<line x1="373" y1="194" x2="175" y2="194" stroke="#417c85" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>
+<line x1="175" y1="194" x2="175" y2="260" stroke="#417c85" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>
+<circle cx="307" cy="326" r="22" fill="#25465a"/>
+<text x="307" y="332" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">97</text>
+<circle cx="307" cy="260" r="22" fill="#25465a"/>
+<text x="307" y="266" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">100</text>
+<circle cx="373" cy="326" r="22" fill="#007569"/>
+<text x="373" y="332" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">16</text>
+<circle cx="175" cy="260" r="22" fill="#007569"/>
+<text x="175" y="266" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">10</text>
+<circle cx="373" cy="260" r="22" fill="#b63825"/>
+<text x="373" y="266" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">17</text>
+<circle cx="241" cy="326" r="22" fill="#ebd4a3"/>
+<text x="241" y="332" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#25465a" text-anchor="middle">P</text>
+<circle cx="307" cy="392" r="22" fill="#ebd4a3"/>
+<text x="307" y="398" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#25465a" text-anchor="middle">P</text>
+<text x="273" y="171" font-size="15" font-family="DejaVu Sans" font-weight="600" fill="#417c85" text-anchor="middle">Only crossing within six steps</text>
+<text x="273" y="502" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#b63825" text-anchor="middle">The required first step lands on H17.</text>
+<rect x="544" y="103" width="486" height="425" fill="white" stroke="#c9d6df" rx="14"/>
+<text x="787" y="137" font-size="22" font-family="DejaVu Sans" font-weight="700" fill="#17384b" text-anchor="middle">H10 to H16</text>
+<line x1="623" y1="458" x2="623" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="689" y1="458" x2="689" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="755" y1="458" x2="755" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="821" y1="458" x2="821" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="887" y1="458" x2="887" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="953" y1="458" x2="953" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="623" y1="458" x2="953" y2="458" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="623" y1="392" x2="953" y2="392" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="623" y1="326" x2="953" y2="326" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="623" y1="260" x2="953" y2="260" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="623" y1="194" x2="953" y2="194" stroke="#dce5ea" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="623" cy="458" r="3" fill="#97acb9"/>
+<circle cx="623" cy="392" r="3" fill="#97acb9"/>
+<circle cx="623" cy="326" r="3" fill="#97acb9"/>
+<circle cx="623" cy="260" r="3" fill="#97acb9"/>
+<circle cx="623" cy="194" r="3" fill="#97acb9"/>
+<circle cx="689" cy="458" r="3" fill="#97acb9"/>
+<circle cx="689" cy="392" r="3" fill="#97acb9"/>
+<circle cx="689" cy="326" r="3" fill="#97acb9"/>
+<circle cx="689" cy="260" r="3" fill="#97acb9"/>
+<circle cx="689" cy="194" r="3" fill="#97acb9"/>
+<circle cx="755" cy="458" r="3" fill="#97acb9"/>
+<circle cx="755" cy="392" r="3" fill="#97acb9"/>
+<circle cx="755" cy="326" r="3" fill="#97acb9"/>
+<circle cx="755" cy="260" r="3" fill="#97acb9"/>
+<circle cx="755" cy="194" r="3" fill="#97acb9"/>
+<circle cx="821" cy="458" r="3" fill="#97acb9"/>
+<circle cx="821" cy="392" r="3" fill="#97acb9"/>
+<circle cx="821" cy="326" r="3" fill="#97acb9"/>
+<circle cx="821" cy="260" r="3" fill="#97acb9"/>
+<circle cx="821" cy="194" r="3" fill="#97acb9"/>
+<circle cx="887" cy="458" r="3" fill="#97acb9"/>
+<circle cx="887" cy="392" r="3" fill="#97acb9"/>
+<circle cx="887" cy="326" r="3" fill="#97acb9"/>
+<circle cx="887" cy="260" r="3" fill="#97acb9"/>
+<circle cx="887" cy="194" r="3" fill="#97acb9"/>
+<circle cx="953" cy="458" r="3" fill="#97acb9"/>
+<circle cx="953" cy="392" r="3" fill="#97acb9"/>
+<circle cx="953" cy="326" r="3" fill="#97acb9"/>
+<circle cx="953" cy="260" r="3" fill="#97acb9"/>
+<circle cx="953" cy="194" r="3" fill="#97acb9"/>
+<line x1="821" y1="392" x2="821" y2="326" stroke="#8197a3" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="821" y1="326" x2="821" y2="260" stroke="#8197a3" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="821" y1="260" x2="821" y2="194" stroke="#8197a3" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="887" y1="326" x2="887" y2="194" stroke="#417c85" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>
+<line x1="887" y1="194" x2="689" y2="194" stroke="#417c85" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>
+<line x1="689" y1="194" x2="689" y2="260" stroke="#417c85" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>
+<circle cx="821" cy="326" r="22" fill="#25465a"/>
+<text x="821" y="332" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">97</text>
+<circle cx="821" cy="260" r="22" fill="#25465a"/>
+<text x="821" y="266" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">100</text>
+<circle cx="887" cy="326" r="22" fill="#007569"/>
+<text x="887" y="332" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">10</text>
+<circle cx="689" cy="260" r="22" fill="#007569"/>
+<text x="689" y="266" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">16</text>
+<circle cx="887" cy="260" r="22" fill="#b63825"/>
+<text x="887" y="266" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="white" text-anchor="middle">21</text>
+<circle cx="755" cy="326" r="22" fill="#ebd4a3"/>
+<text x="755" y="332" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#25465a" text-anchor="middle">P</text>
+<circle cx="821" cy="392" r="22" fill="#ebd4a3"/>
+<text x="821" y="398" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#25465a" text-anchor="middle">P</text>
+<text x="787" y="171" font-size="15" font-family="DejaVu Sans" font-weight="600" fill="#417c85" text-anchor="middle">Only crossing within six steps</text>
+<text x="787" y="502" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#b63825" text-anchor="middle">The required first step lands on H21.</text>
+<circle cx="58" cy="559" r="9" fill="#007569"/>
+<text x="75" y="565" font-size="17" font-family="DejaVu Sans" font-weight="400" fill="#25465a" text-anchor="start">Endpoints</text>
+<circle cx="248" cy="559" r="9" fill="#b63825"/>
+<text x="265" y="565" font-size="17" font-family="DejaVu Sans" font-weight="400" fill="#25465a" text-anchor="start">Blocked first step</text>
+<circle cx="486" cy="559" r="9" fill="#25465a"/>
+<text x="503" y="565" font-size="17" font-family="DejaVu Sans" font-weight="400" fill="#25465a" text-anchor="start">Other H</text>
+<circle cx="636" cy="559" r="9" fill="#ebd4a3"/>
+<text x="653" y="565" font-size="17" font-family="DejaVu Sans" font-weight="400" fill="#25465a" text-anchor="start">Reserved for P96 and P98</text>
+<text x="530" y="602" font-size="16" font-family="DejaVu Sans" font-weight="400" fill="#25465a" text-anchor="middle">Only relevant sites are shown. The dashed route is forced up to the last left and downward steps.</text>
+</svg>

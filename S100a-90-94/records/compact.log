@@ -1,0 +1,12 @@
+PASS existing 48-contact witness
+N W H  K  caps  disjoint
+64 5 13  33  0  0
+64 6 11  824  56  0
+64 6 12  192726  0  0
+64 7 10  167635  32844  2184
+64 7 11  4870100  0  0
+64 8 8  1  144  24
+64 8 9  965010  321980  29260
+64 8 10  24080668  0  0
+64 9 9  39588719  0  0
+PASS no 51+ retained assignment through dimension sum 18, nodes 272016

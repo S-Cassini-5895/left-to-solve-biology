@@ -1,0 +1,20 @@
+block 7 10 4 1 0
+block 16 27 12 2 4
+block 32 33 2 0 0
+block 36 65 30 4 16
+block 77 83 7 0 5
+block 86 90 5 1 1
+block 97 100 4 1 1
+omitted 2 1 19 3 28 27
+omitted 4 2 18 2 28 27
+omitted 5 1 17 1 29 26
+omitted 6 2 17 1 28 27
+omitted 7 2 16 0 29 26
+omitted 8 1 16 1 28 26
+omitted 9 3 16 1 27 26
+omitted 10 1 15 0 28 26
+omitted 11 4 15 0 27 26
+omitted 12 2 15 0 26 23
+omitted 15 2 14 0 25 25
+omitted 16 4 14 0 24 23
+PASS 63 nonempty subsets, 25 pass area

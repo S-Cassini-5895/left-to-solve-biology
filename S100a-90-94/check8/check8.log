@@ -1,0 +1,4 @@
+PASS half payloads 1206 unordered pairs 726615 eligible representatives 1088
+PASS 65536 edge transitions, 33554432 counter transitions
+PASS 23664 masks against padded coordinates
+PASS role tests by omissions (<0,0,1,2+) 2 1281 614 793 subsets 220346 successful sides 2300
